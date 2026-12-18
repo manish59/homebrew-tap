@@ -1,28 +1,28 @@
 class Rigel < Formula
   desc "Fast, native, open-source API client (CLI runner)"
   homepage "https://github.com/manish59/rigel"
-  version "0.9.0-beta.4"
+  version "0.9.0-beta.5"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.4/rigel-0.9.0-beta.4-aarch64-apple-darwin.tar.gz"
-      sha256 "579df715d29640be799ef6200fcecf4ba6e31ba830c18fb8ac5377da15215f05"
+      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.5/rigel-0.9.0-beta.5-aarch64-apple-darwin.tar.gz"
+      sha256 "a942d88dd4a27018b2cbbb358116d0763c175b503ea424dd40cb5a4ffdb8cd3c"
     end
     on_intel do
-      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.4/rigel-0.9.0-beta.4-x86_64-apple-darwin.tar.gz"
-      sha256 "52171ca7e726d6b94477f362534e9d4e66ccdd54388536f66c53e62bc50bb888"
+      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.5/rigel-0.9.0-beta.5-x86_64-apple-darwin.tar.gz"
+      sha256 "21cad84a34715a59ed0f9905099f7b64553effe20b82ffa77971bcc88e83a7f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.4/rigel-0.9.0-beta.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "97153818f026a798ea4e1380b97208160652f2f25617132c2dfd16803b6bef08"
+      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.5/rigel-0.9.0-beta.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "99504754a034b21fef51978913b3e412f63f2c334c7d9f9cdecc19a2a048c142"
     end
     on_intel do
-      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.4/rigel-0.9.0-beta.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "03c416e83bd31035dc8dd33eee792b73f674c3424587c4bbcc0e2e2ad56c57bc"
+      url "https://github.com/manish59/rigel/releases/download/v0.9.0-beta.5/rigel-0.9.0-beta.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ec60ea3d39dc84190dd13dc81f0886b8d734e29a2fb394e39f8be90954cae7d5"
     end
   end
 

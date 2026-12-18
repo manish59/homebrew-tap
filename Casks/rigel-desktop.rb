@@ -1,9 +1,9 @@
 cask "rigel-desktop" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.9.0-beta.4"
-  sha256 arm:   "3125bd74327bc9f276efbf21af4557c94a05c8d34ad2f52d9fef385f2784f402",
-         intel: "98e1b55a90acf27185795938572cd82b76a001a579deae0ba745ac331aefa6ff"
+  version "0.9.0-beta.5"
+  sha256 arm:   "d8fabff7c60940ac709180a6d5e6b300933c97c05eddf0f3f6120dc7e1b92ba5",
+         intel: "d4f87cd93e0b3daa0bb55ebfeea4b0a0a39e5c38930e182fcb310184d1274614"
 
   url "https://github.com/manish59/rigel/releases/download/v#{version}/rigel-desktop-#{version}-#{arch}-apple-darwin.dmg"
   name "Rigel"
